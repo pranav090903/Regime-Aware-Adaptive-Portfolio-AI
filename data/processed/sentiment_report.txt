@@ -1,0 +1,23 @@
+============================================================
+    SENTIMENT ANALYSIS REPORT
+    Powered by Generative AI
+============================================================
+
+  SPY     [-]                       -0.030  NEUTRAL
+          Pos: 27.7%  Neg: 30.7%  Neutral: 41.6%  (10 articles)
+
+  AGG     [+] ||                    +0.106  SLIGHTLY BULLISH
+          Pos: 25.9%  Neg: 15.3%  Neutral: 58.8%  (10 articles)
+
+  GLD     [+]                       +0.017  NEUTRAL
+          Pos: 40.1%  Neg: 38.4%  Neutral: 21.6%  (10 articles)
+
+------------------------------------------------------------
+  OVERALL MARKET SENTIMENT: +0.031 (NEUTRAL)
+
+  Interpretation: Mixed sentiment. No strong directional bias.
+  Action: Maintain balanced positioning.
+
+  Model: ProsusAI/finbert
+  Generated: 2026-02-16 14:00:08
+============================================================

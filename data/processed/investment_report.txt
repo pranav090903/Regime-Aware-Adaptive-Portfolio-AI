@@ -1,0 +1,45 @@
+============================================================
+    📊 ADAPTIVE PORTFOLIO AI
+    Investment Analysis Report
+============================================================
+
+📋 EXECUTIVE SUMMARY
+──────────────────────────────────────────────────
+The adaptive portfolio engine has delivered moderate positive returns with a CAGR of 6.24% and a Sharpe ratio of 0.9654. The system currently operates in a low-volatility / bullish market regime. Maximum drawdown has been contained to -10.55%, demonstrating effective risk control.
+
+📊 PERFORMANCE ANALYSIS
+──────────────────────────────────────────────────
+  CAGR:              6.24%
+  Annualized Vol:    6.49%
+  Sharpe Ratio:      0.9654
+  Sortino Ratio:     1.2355
+  Calmar Ratio:      0.5912
+  Max Drawdown:      -10.55%
+  CVaR (95%):        -0.97%
+
+🛡 RISK ASSESSMENT
+──────────────────────────────────────────────────
+  Overall Risk Level: 🟡 MODERATE
+  Drawdown Control:   ⚠️ Moderate (10-20%)
+  Volatility:         ✅ Below target
+
+📈 CURRENT POSITIONING
+──────────────────────────────────────────────────
+  SPY    ████████                       28.04%
+  AGG    ███████                        23.46%
+  GLD    ███████                        24.86%
+
+  Regime: low-volatility / bullish
+  The portfolio is primarily positioned in SPY (28.0%). This reflects a risk-on stance appropriate for the current bullish regime. LOGIC: High-confidence regime -> Higher base allocation -> Loose risk scaling.
+
+💡 OUTLOOK & RECOMMENDATIONS
+──────────────────────────────────────────────────
+  • Acceptable risk-adjusted returns. Consider optimization opportunities.
+  • Drawdown well-controlled. Risk management is effective.
+  • Bullish regime sustained. Continue opportunistic positioning.
+  • Continue real-time risk monitoring and stress testing.
+
+============================================================
+Report generated: 2026-02-16 14:00:11
+Adaptive Portfolio AI — Autonomous Engine
+============================================================

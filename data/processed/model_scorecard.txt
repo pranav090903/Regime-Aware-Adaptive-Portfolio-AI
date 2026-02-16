@@ -1,0 +1,16 @@
+=================================================================
+  🎯 MODEL ACCURACY & CONFIDENCE SCORECARD
+=================================================================
+
+  Component                  Accuracy   Confidence   Grade
+  ──────────────────────── ────────── ──────────── ───────
+  Regime Detection              72.7%        67.5%      B-
+  Portfolio Strategy            59.3%        58.3%      C-
+  Sentiment Analysis            53.3%        43.6%      D+
+  RL Agent                      64.0%        58.0%       C
+  TFT Forecasting                 ---          ---     N/A
+  ──────────────────────── ────────── ──────────── ───────
+  ⭐ OVERALL SYSTEM              62.9%        58.6%      C-
+
+  Confidence Adjustment: -10%
+=================================================================

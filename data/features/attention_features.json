@@ -1,0 +1,30 @@
+{
+  "rankings": [
+    {
+      "feature": "regime",
+      "importance": 0.3107941439350912
+    },
+    {
+      "feature": "volume",
+      "importance": 0.2261671427386599
+    },
+    {
+      "feature": "drawdown",
+      "importance": 0.18175733486770035
+    },
+    {
+      "feature": "returns",
+      "importance": 0.13060839334271626
+    },
+    {
+      "feature": "momentum",
+      "importance": 0.11333531610968235
+    },
+    {
+      "feature": "volatility",
+      "importance": 0.037337669006149765
+    }
+  ],
+  "top_feature": "regime",
+  "concentration": 0.31079414390401183
+}

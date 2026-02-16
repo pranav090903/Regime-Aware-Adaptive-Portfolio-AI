@@ -1,0 +1,32 @@
+version: "3.8"
+
+services:
+  dashboard:
+    build: .
+    container_name: adaptive-portfolio-dashboard
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+      - ./config:/app/config
+    environment:
+      - HF_API_TOKEN=${HF_API_TOKEN:-}
+      - HF_MODEL_NAME=${HF_MODEL_NAME:-}
+    command: streamlit run app/dashboard.py --server.port=8501 --server.address=0.0.0.0
+    restart: unless-stopped
+
+  api:
+    build: .
+    container_name: adaptive-portfolio-api
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+      - ./config:/app/config
+    environment:
+      - HF_API_TOKEN=${HF_API_TOKEN:-}
+      - HF_MODEL_NAME=${HF_MODEL_NAME:-}
+    command: python app/api.py
+    restart: unless-stopped

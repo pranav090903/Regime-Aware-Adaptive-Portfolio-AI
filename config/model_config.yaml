@@ -1,0 +1,4 @@
+
+
+regime_detection:
+  n_clusters: 3

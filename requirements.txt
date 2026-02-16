@@ -1,0 +1,38 @@
+# ── Core ──────────────────────────────────────
+numpy
+pandas
+scikit-learn
+scipy
+hmmlearn
+
+# ── Data ──────────────────────────────────────
+yfinance
+pyyaml
+
+# ── Deep Learning (Phase 2) ───────────────────
+torch
+pytorch-lightning
+pytorch-forecasting
+
+# ── Hyperparameter Tuning ─────────────────────
+optuna
+
+# ── Reinforcement Learning (Phase 3) ──────────
+gymnasium
+stable-baselines3
+
+# ── Explainability (Phase 4) ──────────────────
+shap
+
+# ── LLM Report Generation ────────────────────
+transformers
+python-dotenv
+
+# ── API (Phase 5) ─────────────────────────────
+fastapi
+uvicorn
+python-multipart
+
+# ── Dashboard (Phase 5) ──────────────────────
+streamlit
+plotly

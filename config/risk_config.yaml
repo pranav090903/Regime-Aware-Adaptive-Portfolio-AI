@@ -1,0 +1,6 @@
+target_volatility: 0.08
+max_drawdown: 0.15
+max_leverage: 1.5
+cvar_alpha: 0.95
+stress_max_drawdown: 0.35
+transaction_cost_override: 0.0005

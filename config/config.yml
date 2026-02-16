@@ -1,0 +1,18 @@
+tickers:
+  - SPY
+  - AGG
+  - GLD
+
+start_date: "2015-01-01"
+end_date: "2025-01-01"
+
+volatility_target: 0.08
+max_drawdown_limit: 0.15
+
+rl:
+  learning_rate: 0.0003
+  gamma: 0.99
+  batch_size: 64
+  lambda_volatility: 0.5
+  lambda_drawdown: 1.0
+  lambda_turnover: 0.1
